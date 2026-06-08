@@ -29,6 +29,7 @@ _AI-powered applications built on Celo._
 
 _Tools to help developers build AI applications on Celo._
 
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - On-chain trust scoring MCP server for AI agent wallets on Solana. Verify agent identity and reputation before x402 micropayments. Free tools included.
 - [Tool Name](link) - Short description of the tool.
 
 ## Learning Resources
